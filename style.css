@@ -1,8 +1,309 @@
+
+/* ALGEMEEN */
+
 * {
+    font-family: 'Calibri', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+html, body {
+    min-height: 100%;
+}
+
+body {
     background-color: #F4F0EC;
-    font-family: 'calibri', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    box-sizing: border-box;
 }
 
 h1, h2 {
-    font-family: 'times new roman', serif;
+    font-family: 'Times New Roman', serif;
+}
+
+
+/* HEADER ALL */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+header a {
+    color: black;
+}
+
+header a:hover {
+    color: #CEAFA6;
+}
+
+
+/* INDEX.HTML */
+
+.inhoud {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem 3rem;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.intro-tekst {
+    flex: 1;
+    min-width: 0;
+}
+
+.intro-tekst h1 {
+    font-family: 'Times New Roman', serif;
+    font-size: 3rem;
+    text-transform: uppercase;
+    font-weight: normal;
+    margin-bottom: 1rem;
+}
+
+.intro-tekst p {
+    line-height: 1.5;
+    color: black;
+}
+
+.intro-foto {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+    padding-top: 0.5rem;
+}
+
+.ik {
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.bloem {
+    position: absolute;
+    width: 30%;
+    height: auto;
+    top: -2rem;
+    right: 7rem;
+    z-index: 2;
+}
+
+.specialisaties {
+    flex-basis: 100%;
+    text-align: center;
+    font-family: 'Times New Roman', serif;
+    letter-spacing: 0.3rem;
+    margin-top: 2rem;
+}
+
+
+/* MIJN PROJECTEN OP INDEX.HTML */
+
+.project-overzicht {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 3rem auto;
+    gap: 1.5rem;
+}
+
+.project-index {
+    flex: 1;
+    min-width: 0;
+}
+
+.project-index .nummer {
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+    color: #3F4140;
+    margin-bottom: 0.5rem;
+}
+
+.project-index img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-index .beschrijving {
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 1rem;
+    text-align: center;
+    color: black;
+    border-top: 1px solid black;
+    padding-top: 0.4rem;
+    margin-top: 0.6rem;
+}
+
+.bekijk-meer {
+    flex-basis: 100%;
+    text-align: right;
+    margin-top: 1rem;
+}
+
+.bekijk-meer a {
+    color: black;
+}
+
+.bekijk-meer a:hover {
+    color: #CEAFA6;
+}
+
+
+/* PROJECT.HTML */
+
+.titel-projecten {
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.titel-projecten h1 {
+    font-family: 'Times New Roman', serif;
+    font-size: 2.5rem;
+    font-weight: normal;
+}
+
+.realisaties {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.projecten {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem 1rem;
+}
+
+.nummer {
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+.project img {
+    width: 80%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+.project a {
+    display: block;
+    text-align: center;
+    margin-top: 0.3rem;
+    color: #68615D;
+}
+
+.beschrijving {
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    text-align: center;
+    border-top: 1px solid black;
+    padding-top: 0.3rem;
+    margin-top: 0.5rem;
+}
+
+
+/* WERKVELDBEZOEK.HTML */
+
+.werkveld {
+    max-width: 1000px;
+    margin: 3rem auto 2rem auto;
+    padding: 1rem 2rem;
+}
+
+.werkveld h1 {
+    font-family: 'Times New Roman', serif;
+    font-size: 3rem;
+    font-weight: normal;
+    margin-bottom: 1.5rem;
+    color: #242321;
+}
+
+.werkveld-tekst {
+    max-width: 900px;
+}
+
+.werkveld-tekst p {
+    font-family: 'Calibri', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #3F4140;
+    text-align: justify;
+}
+
+.werkveld-fotos {
+    max-width: 1000px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.werkveld-fotos img {
+    width: calc(25% - 1.125rem);
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.werkveld-fotos img:hover {
+    transform: translateY(-5px);
+}
+
+
+/* FOOTER ALL */
+
+footer {
+    background-color: #ECDFD9;
+    width: calc(100% + 4rem);
+    margin-top: auto;
+    margin-left: -2rem;
+    margin-bottom: -2rem;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+footer ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type: none;
+}
+
+.left {
+    width: 30%;
+}
+
+.right {
+    width: 70%;
+}
+
+footer a {
+    color: black;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #CEAFA6;
 }
