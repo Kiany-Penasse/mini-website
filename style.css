@@ -307,3 +307,231 @@ footer a {
 footer a:hover {
     color: #CEAFA6;
 }
+
+/* RESPONSIVE DESIGN*/
+
+/* TABLET */
+@media screen and (max-width: 900px) {
+    body {
+        padding: 1.5rem;
+    }
+
+    header {
+        gap: 1rem;
+    }
+
+    header nav {
+        gap: 1rem;
+    }
+
+    .inhoud {
+        max-width: 700px;
+        gap: 2rem;
+        padding: 1.5rem 0;
+    }
+
+    .intro-tekst h1 {
+        font-size: 2.5rem;
+    }
+
+    .ik {
+        height: 300px;
+        width: 100%;
+    }
+
+    .bloem {
+        right: 3rem;
+        width: 30%;
+    }
+
+    .project-overzicht {
+        max-width: 700px;
+        gap: 1rem;
+    }
+
+    .project-index img {
+        height: 220px;
+    }
+
+    .realisaties {
+        max-width: 700px;
+    }
+
+    .projecten {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem 1rem;
+    }
+
+    .werkveld {
+        padding: 1rem;
+    }
+
+    .werkveld-fotos {
+        padding: 0 1rem;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .werkveld-fotos img {
+        width: calc(50% - .5rem);
+    }
+}
+
+/* SMARTPHONE*/
+@media screen and (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    header nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: .8rem 1rem;
+    }
+
+    header nav a {
+        font-size: .9rem;
+    }
+
+    .inhoud {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        padding: 2rem 0;
+    }
+
+    .intro-tekst, .intro-foto {
+        width: 100%;
+        flex: auto;
+    }
+
+    .intro-tekst h1 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .intro-tekst p {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .intro-foto {
+        display: flex;
+        justify-content: center;
+        padding-top: 1rem;
+    }
+
+    .ik {
+        width: 85%;
+        height: 300px;
+    }
+
+    .bloem {
+        width: 30%;
+        right: 10%;
+        top: -1rem;
+    }
+
+    .specialisaties {
+        margin-top: 0;
+        font-size: .9rem;
+        letter-spacing: .15rem;
+    }
+
+    .project-overzicht {
+        flex-direction: column;
+        gap: 2rem;
+        margin: 2rem auto;
+    }
+
+    .project-index {
+        width: 100%;
+    }
+
+    .project-index img {
+        height: 250px;
+    }
+
+    .bekijk-meer {
+        text-align: center;
+    }
+
+    .titel-projecten {
+        margin-top: 2rem;
+    }
+
+    .titel-projecten h1 {
+        font-size: 2rem;
+    }
+
+    .realisaties {
+        padding: .5rem 0;
+    }
+
+    .projecten {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .project img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .werkveld {
+        margin: 2rem auto;
+        padding: 0;
+    }
+
+    .werkveld h1 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .werkveld-tekst p {
+        font-size: 1rem;
+        line-height: 1.6;
+        text-align: left;
+    }
+
+    .werkveld-fotos {
+        padding: 0;
+        gap: 1rem;
+    }
+
+    .werkveld-fotos img {
+        width: 100%;
+        height: 230px;
+    }
+
+    footer {
+        padding: 1.5rem 1rem;
+    }
+
+    footer h2 {
+        font-size: 1.4rem;
+        margin-bottom: 1rem;
+    }
+
+    footer ul {
+        gap: .5rem 0;
+    }
+
+    .left {
+        width: 30%;
+    }
+
+    .right {
+        width: 70%;
+        overflow-wrap: anywhere;
+    }
+}
+
+
