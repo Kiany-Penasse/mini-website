@@ -7,13 +7,11 @@ Met deze website wil ik mezelf voorstellen, mijn creatieve projecten presenteren
 interesses binnen digitale vormgeving.  De website heeft een minimalistische en stijlvolle uitstraling, waarbij typografie, kleuren en voldoende witruimte centraal staan.
 
 De website bestaat uit drie onderdelen:
-
-- Home:Een persoonlijke introductie waarin ik mezelf voorstel en mijn specialisaties en enkele projecten toon.
+- Home: Een persoonlijke introductie waarin ik mezelf voorstel en mijn specialisaties en enkele projecten toon.
 - Projecten: Een overzicht van mijn 9 creatieve realisaties en ontwerpen.
 - Werkveldbezoek: Een verslag van mijn werkveldbezoek, aangevuld met foto's.
 
 Voor het ontwikkelen van deze website heb ik gebruikgemaakt van:
-
 - HTML: Voor de structuur en inhoud van de website.
 - CSS: Voor de vormgeving, opmaak en responsive layout.
 - Flexbox: Voor het positioneren en uitlijnen van verschillende elementen.
